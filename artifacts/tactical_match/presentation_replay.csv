@@ -1,0 +1,15 @@
+style,seed,turn,action,ko,result,own_points,opponent_points,prior_lead,prior_pressure,pressure,cards
+ko_first,30001,1,build_pressure,False,0,0,1,0,0,1,()
+ko_first,30001,2,ko_attempt,False,0,0,1,-1,1,0,()
+ko_first,30001,3,build_pressure,False,0,1,1,-2,0,1,"((9, 10),)"
+ko_first,30001,4,build_pressure,False,0,1,1,-1,1,2,"((9, 10),)"
+ko_first,30001,5,ko_attempt,True,1,0,0,-1,2,0,"((9, 10),)"
+decision_first,30001,1,score_points,False,0,0,0,0,0,0,()
+decision_first,30001,2,protect_lead,False,0,0,0,0,0,0,()
+decision_first,30001,3,protect_lead,False,0,0,0,0,0,0,"((10, 10),)"
+decision_first,30001,4,score_points,False,0,1,0,0,0,0,"((10, 10),)"
+decision_first,30001,5,score_points,False,0,1,0,1,0,0,"((10, 10),)"
+decision_first,30001,6,protect_lead,False,0,0,1,2,0,0,"((10, 10), (10, 9))"
+decision_first,30001,7,protect_lead,False,0,0,1,1,0,0,"((10, 10), (10, 9))"
+decision_first,30001,8,score_points,False,0,1,1,0,0,0,"((10, 10), (10, 9))"
+decision_first,30001,9,score_points,False,1,1,0,0,0,0,"((10, 10), (10, 9), (10, 10))"

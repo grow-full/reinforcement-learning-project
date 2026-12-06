@@ -1,0 +1,3 @@
+reward_mode,model,safe_probability,risky_probability,greedy_action,actual_demo_seed,actual_scorecard,actual_total,actual_result
+score,score_seed11.pt,5.310134588445113e-14,1.0,1,42,10-9 / 10-9 / 8-10,28-28,draw
+decision,decision_seed11.pt,6.672393283224665e-06,0.9999933242797852,1,42,10-9 / 10-9 / 8-10,28-28,draw

@@ -1,0 +1,10 @@
+policy,seed,games,wins,draws,losses,ko_wins,decision_wins
+outcome_only,11,1667,1232,277,158,33,1199
+ko_first,11,1667,1261,84,322,1212,49
+decision_first,11,1667,1258,291,118,5,1253
+outcome_only,31,1667,1221,285,161,97,1124
+ko_first,31,1667,1274,83,310,1198,76
+decision_first,31,1667,1310,249,108,5,1305
+outcome_only,51,1666,1290,241,135,26,1264
+ko_first,51,1666,1244,88,334,1190,54
+decision_first,51,1666,1267,283,116,3,1264

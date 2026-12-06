@@ -1,0 +1,5 @@
+reward_mode,seed,step,games,wins,draws,losses,win_rate,draw_rate,loss_rate,mean_decision_margin
+decision,11,30000,100,92,0,8,0.92,0.0,0.08,3.74
+decision,11,60000,100,92,0,8,0.92,0.0,0.08,3.74
+decision,11,90000,100,92,0,8,0.92,0.0,0.08,3.74
+decision,11,120000,100,92,0,8,0.92,0.0,0.08,3.74

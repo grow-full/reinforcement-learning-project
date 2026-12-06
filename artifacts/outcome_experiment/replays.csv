@@ -1,0 +1,44 @@
+seed,match_seed,win_type,turn,round,round_elapsed_seconds,action,prior_pressure,own_points,opponent_points,cards
+11,40001,decision,1,1,100,protect_lead,0,0,0,()
+11,40001,decision,2,1,200,score_points,0,1,0,()
+11,40001,decision,3,1,300,score_points,0,0,0,"((10, 9),)"
+11,40001,decision,4,2,100,score_points,0,1,0,"((10, 9),)"
+11,40001,decision,5,2,200,score_points,0,0,1,"((10, 9),)"
+11,40001,decision,6,2,300,score_points,0,1,1,"((10, 9), (10, 10))"
+11,40001,decision,7,3,100,protect_lead,0,0,0,"((10, 9), (10, 10))"
+11,40001,decision,8,3,200,score_points,0,1,0,"((10, 9), (10, 10))"
+11,40001,decision,9,3,300,score_points,0,1,0,"((10, 9), (10, 10), (10, 9))"
+11,40009,ko,1,1,100,score_points,0,0,0,()
+11,40009,ko,2,1,200,score_points,0,1,1,()
+11,40009,ko,3,1,300,build_pressure,0,0,1,"((9, 10),)"
+11,40009,ko,4,2,100,build_pressure,1,0,0,"((9, 10),)"
+11,40009,ko,5,2,200,score_points,2,1,0,"((9, 10),)"
+11,40009,ko,6,2,300,score_points,0,1,1,"((9, 10), (10, 9))"
+11,40009,ko,7,3,100,ko_attempt,0,0,0,"((9, 10), (10, 9))"
+31,41668,decision,1,1,100,score_points,0,1,1,()
+31,41668,decision,2,1,200,build_pressure,0,1,0,()
+31,41668,decision,3,1,300,score_points,1,1,0,"((10, 9),)"
+31,41668,decision,4,2,100,protect_lead,0,0,0,"((10, 9),)"
+31,41668,decision,5,2,200,score_points,0,1,0,"((10, 9),)"
+31,41668,decision,6,2,300,score_points,0,1,1,"((10, 9), (10, 9))"
+31,41668,decision,7,3,100,build_pressure,0,1,1,"((10, 9), (10, 9))"
+31,41668,decision,8,3,200,protect_lead,1,0,0,"((10, 9), (10, 9))"
+31,41668,decision,9,3,300,score_points,0,0,0,"((10, 9), (10, 9), (10, 10))"
+31,41684,ko,1,1,100,score_points,0,1,0,()
+31,41684,ko,2,1,200,build_pressure,0,1,1,()
+31,41684,ko,3,1,300,score_points,1,1,0,"((10, 9),)"
+31,41684,ko,4,2,100,score_points,0,0,1,"((10, 9),)"
+31,41684,ko,5,2,200,build_pressure,0,0,1,"((10, 9),)"
+31,41684,ko,6,2,300,build_pressure,1,1,1,"((10, 9), (9, 10))"
+31,41684,ko,7,3,100,ko_attempt,2,0,0,"((10, 9), (9, 10))"
+51,43335,decision,1,1,100,protect_lead,0,0,0,()
+51,43335,decision,2,1,200,score_points,0,1,0,()
+51,43335,decision,3,1,300,score_points,0,0,0,"((10, 9),)"
+51,43335,decision,4,2,100,score_points,0,1,1,"((10, 9),)"
+51,43335,decision,5,2,200,score_points,0,1,1,"((10, 9),)"
+51,43335,decision,6,2,300,build_pressure,0,1,1,"((10, 9), (10, 10))"
+51,43335,decision,7,3,100,score_points,1,1,1,"((10, 9), (10, 10))"
+51,43335,decision,8,3,200,score_points,0,1,0,"((10, 9), (10, 10))"
+51,43335,decision,9,3,300,score_points,0,0,1,"((10, 9), (10, 10), (10, 10))"
+51,43384,ko,1,1,100,build_pressure,0,0,0,()
+51,43384,ko,2,1,200,ko_attempt,1,0,0,()

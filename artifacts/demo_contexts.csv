@@ -1,0 +1,7 @@
+reward_mode,score_context,completed_margin,safe_probability,risky_probability,greedy_action
+score,behind,-2,9.19318535685075e-14,1.0,1
+score,tied,0,6.483282335469076e-14,1.0,1
+score,ahead,2,5.310134588445113e-14,1.0,1
+decision,behind,-2,0.0001498455530963838,0.9998501539230347,1
+decision,tied,0,2.8355716494843364e-05,0.9999716281890869,1
+decision,ahead,2,6.672393283224665e-06,0.9999933242797852,1

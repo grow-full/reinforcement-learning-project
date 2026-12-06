@@ -1,0 +1,7 @@
+method,entropy,seed,wins,ko_wins,draws,losses,win_rate
+reinforce,0.03,11,150,150,2,48,0.75
+reinforce,0.03,31,150,150,3,47,0.75
+reinforce,0.03,51,142,140,4,54,0.71
+actor_critic,0.0,11,156,156,0,44,0.78
+actor_critic,0.0,31,156,156,0,44,0.78
+actor_critic,0.0,51,156,156,0,44,0.78

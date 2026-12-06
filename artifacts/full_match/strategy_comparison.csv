@@ -1,0 +1,5 @@
+strategy,games,ko_wins,decision_wins,draws,losses,win_rate
+aggressive_ko,10000,7913,0,20,2067,0.7913
+stable_decision,10000,0,9046,573,381,0.9046
+aggressive_contextual,10000,3638,4303,301,1758,0.7941
+stable_contextual,10000,87,9046,438,429,0.9133

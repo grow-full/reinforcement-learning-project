@@ -1,0 +1,15 @@
+phase,seed,round,turn,ko,margin,agent_points,opponent_points,done,reward,action,ko_probability
+before,30005,1,1,False,0,0,0,False,0,0,0.3677746653556824
+before,30005,1,2,False,0,0,0,False,0,1,0.3692408502101898
+before,30005,1,3,False,0,1,1,False,0,1,0.3718581199645996
+before,30005,2,4,False,0,1,1,False,0,1,0.38070356845855713
+before,30005,2,5,False,0,0,0,False,0,1,0.3830561935901642
+before,30005,2,6,False,0,0,0,False,0,1,0.3864363133907318
+before,30005,3,7,False,0,1,1,False,0,1,0.39516904950141907
+before,30005,3,8,False,0,0,0,False,0,0,0.39862656593322754
+before,30005,3,9,False,-1,0,1,True,-1,1,0.4028402268886566
+after,30005,1,1,False,0,0,0,False,0,0,0.9879302978515625
+after,30005,1,2,False,0,0,0,False,0,0,0.9878085851669312
+after,30005,1,3,False,-1,0,1,False,0,0,0.9870381355285645
+after,30005,2,4,False,-2,0,1,False,0,0,0.9854936003684998
+after,30005,2,5,True,-2,0,0,True,1,0,0.9865893125534058
